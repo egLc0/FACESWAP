@@ -1,0 +1,6 @@
+flask>=2.3.2
+insightface>=0.7.3
+onnxruntime>=1.16.0
+opencv-python>=4.8.0
+mediapipe>=0.10.11
+numpy>=1.24.0

@@ -1,0 +1,10 @@
+
+services:
+  - type: web
+    name: faceswap-pro-web
+    env: docker
+    plan: starter
+    region: frankfurt
+    previews: true
+    autoDeploy: true
+    healthCheckPath: /
